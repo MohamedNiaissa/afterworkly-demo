@@ -1,0 +1,47 @@
+main {
+  max-width: 800px;
+}
+
+.container {
+  overflow-x: hidden;
+}
+
+button {
+  border: none;
+  outline: none;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #4a5568;
+  transition: color 0.3s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #2b6cb0;
+}
+
+.profile-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+  z-index: 1;
+}
+
+.profile-banner img {
+  transition: transform 0.3s ease;
+}
+
+.profile-banner:hover img {
+  transform: scale(1.02);
+}

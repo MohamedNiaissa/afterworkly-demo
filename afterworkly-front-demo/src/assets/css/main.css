@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+
+body {
+  font-family: 'Inter', sans-serif; 
+}
+
+/* html {
+  color-scheme: light dark;
+} */
+
+
+
+html,
+body,
+#app {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#app > * {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+  height: 100%;
+  overflow: scroll;
+}
